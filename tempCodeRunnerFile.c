@@ -1,0 +1,2 @@
+
+    printf("Copied array:\n");
